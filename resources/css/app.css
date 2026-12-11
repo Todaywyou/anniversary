@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+@import './theme.css';
+@import './scenes.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+    --font-serif: 'Cormorant Garamond', Georgia, Cambria, 'Times New Roman', Times, serif;
+    --font-script: 'Dancing Script', 'Cormorant Garamond', cursive, serif;
+
+    --color-blush-50: #fff8fa;
+    --color-blush-100: #fce4ec;
+    --color-blush-200: #f8bbd0;
+    --color-lavender-100: #ede7f6;
+    --color-lavender-200: #d8c7f0;
+    --color-plum-800: #3a2246;
+    --color-plum-950: #1b1026;
+}

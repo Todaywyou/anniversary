@@ -1,0 +1,231 @@
+/* ==========================================================================
+   OUR LOVE STORY — Global Theme, Glassmorphism, Ambient Particles & Music Dock
+   ========================================================================== */
+
+:root {
+    --romantic-bg: linear-gradient(155deg, #fff8fa 0%, #fdeef4 42%, #f4ecfb 78%, #fff7f1 100%);
+    --glass-bg: rgba(255, 255, 255, 0.72);
+    --glass-border: rgba(255, 255, 255, 0.85);
+    --rose-accent: #e55c8a;
+    --plum-text: #3d2139;
+}
+
+body {
+    font-family: var(--font-sans);
+    background: var(--romantic-bg);
+    background-attachment: fixed;
+    color: var(--plum-text);
+}
+
+/* Editorial typography helpers */
+.font-serif {
+    font-family: var(--font-serif);
+}
+
+.font-script {
+    font-family: var(--font-script);
+}
+
+/* Soft glassmorphism surfaces */
+.glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-nav {
+    background: rgba(255, 250, 252, 0.9);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.92);
+}
+
+#story-navbar[data-welcome-mode='true'] .glass-nav {
+    background: rgba(34, 18, 48, 0.45);
+    border-color: rgba(255, 224, 236, 0.2);
+}
+
+#story-navbar[data-welcome-mode='true'] .nav-brand-title,
+#story-navbar[data-welcome-mode='true'] .nav-brand-sub {
+    color: #fff3f7;
+}
+
+#story-navbar[data-welcome-mode='true'] .nav-pill {
+    color: rgba(255, 236, 244, 0.82);
+}
+
+#story-navbar[data-welcome-mode='true'] .nav-pill:hover {
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+}
+
+#story-navbar[data-welcome-mode='true'] .nav-pill.is-active {
+    background: linear-gradient(135deg, rgba(244, 114, 182, 0.9), rgba(192, 132, 252, 0.9));
+    color: #ffffff;
+}
+
+#story-navbar[data-welcome-mode='true'] .dark-mode-chip {
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffe8f1;
+}
+
+.nav-brand-title {
+    color: #46213f;
+}
+
+.nav-brand-sub {
+    color: #8f6081;
+}
+
+.nav-pill {
+    color: #6a4060;
+}
+
+.nav-pill:hover {
+    background: rgba(244, 143, 177, 0.18);
+    color: #b83b6a;
+}
+
+.nav-pill.is-active,
+.mobile-nav-pill.is-active {
+    background: linear-gradient(135deg, #ec608e, #c084d4);
+    color: #ffffff;
+    box-shadow: 0 6px 16px -4px rgba(229, 92, 138, 0.45);
+}
+
+.mobile-nav-pill {
+    background: rgba(255, 255, 255, 0.65);
+    color: #5b3252;
+}
+
+/* Chapter transition curtain */
+#chapter-transition-curtain .curtain-backdrop {
+    background: radial-gradient(circle at center, rgba(255, 236, 244, 0.96) 0%, rgba(241, 224, 248, 0.98) 55%, rgba(255, 245, 240, 0.99) 100%);
+    backdrop-filter: blur(18px);
+}
+
+/* Ambient twinkling stars, falling petals, floating hearts */
+.ambient-star {
+    position: absolute;
+    border-radius: 9999px;
+    background: radial-gradient(circle, #ffffff 0%, rgba(255, 230, 242, 0.7) 60%, transparent 100%);
+    animation: twinkleStar var(--twinkle-dur, 4s) ease-in-out infinite;
+    animation-delay: var(--twinkle-delay, 0s);
+}
+
+.ambient-petal {
+    position: absolute;
+    top: -30px;
+    border-radius: 75% 15% 75% 15%;
+    background: linear-gradient(135deg, rgba(255, 206, 223, 0.85), rgba(244, 143, 177, 0.58));
+    box-shadow: 0 2px 6px rgba(219, 112, 147, 0.14);
+    animation: fallPetal var(--fall-dur, 14s) linear infinite;
+    animation-delay: var(--fall-delay, 0s);
+}
+
+.ambient-float-heart {
+    position: absolute;
+    bottom: -30px;
+    color: rgba(240, 120, 160, 0.24);
+    animation: floatUpHeart var(--float-dur, 16s) ease-in infinite;
+    animation-delay: var(--float-delay, 0s);
+}
+
+@keyframes twinkleStar {
+    0%, 100% {
+        opacity: 0.25;
+        transform: scale(0.85);
+    }
+    50% {
+        opacity: 0.95;
+        transform: scale(1.25);
+    }
+}
+
+@keyframes fallPetal {
+    0% {
+        transform: translate3d(0, -5vh, 0) rotate(0deg);
+        opacity: 0;
+    }
+    12% {
+        opacity: 0.85;
+    }
+    88% {
+        opacity: 0.75;
+    }
+    100% {
+        transform: translate3d(var(--drift-x, 60px), 108vh, 0) rotate(320deg);
+        opacity: 0;
+    }
+}
+
+@keyframes floatUpHeart {
+    0% {
+        transform: translate3d(0, 0, 0) scale(0.75);
+        opacity: 0;
+    }
+    18% {
+        opacity: 0.55;
+    }
+    82% {
+        opacity: 0.38;
+    }
+    100% {
+        transform: translate3d(var(--drift-x, -30px), -108vh, 0) scale(1.2);
+        opacity: 0;
+    }
+}
+
+/* Music player visualizer */
+.music-visualizer .eq-bar {
+    width: 3px;
+    height: 4px;
+    border-radius: 9999px;
+    background: linear-gradient(to top, #e55c8a, #c084d4);
+    transition: height 0.2s ease;
+}
+
+.music-visualizer.is-playing .eq-bar:nth-child(1) {
+    animation: eqDance 0.75s ease-in-out infinite alternate;
+}
+.music-visualizer.is-playing .eq-bar:nth-child(2) {
+    animation: eqDance 0.55s ease-in-out 0.15s infinite alternate;
+}
+.music-visualizer.is-playing .eq-bar:nth-child(3) {
+    animation: eqDance 0.85s ease-in-out 0.05s infinite alternate;
+}
+.music-visualizer.is-playing .eq-bar:nth-child(4) {
+    animation: eqDance 0.6s ease-in-out 0.22s infinite alternate;
+}
+.music-visualizer.is-playing .eq-bar:nth-child(5) {
+    animation: eqDance 0.7s ease-in-out 0.1s infinite alternate;
+}
+
+@keyframes eqDance {
+    0% {
+        height: 4px;
+    }
+    50% {
+        height: 15px;
+    }
+    100% {
+        height: 20px;
+    }
+}
+
+/* Reduced-motion accessibility fallback */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .ambient-petal,
+    .ambient-float-heart {
+        display: none !important;
+    }
+}

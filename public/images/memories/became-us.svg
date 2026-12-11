@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="The Day We Became Us illustration">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffdce8"/>
+      <stop offset="50%" stop-color="#eadcf8"/>
+      <stop offset="100%" stop-color="#fff4ec"/>
+    </linearGradient>
+    <radialGradient id="halo4" cx="50%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#fff9fb"/>
+      <stop offset="100%" stop-color="#fff9fb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg4)"/>
+  <circle cx="400" cy="285" r="240" fill="url(#halo4)"/>
+  <!-- Floral wreath -->
+  <circle cx="400" cy="295" r="175" fill="none" stroke="#d99bb5" stroke-width="3" stroke-dasharray="6 8"/>
+  <g fill="#f29cb9">
+    <circle cx="265" cy="180" r="18"/><circle cx="535" cy="180" r="18"/><circle cx="245" cy="390" r="16"/><circle cx="555" cy="390" r="16"/>
+  </g>
+  <g fill="#d5bdf2">
+    <circle cx="245" cy="205" r="14"/><circle cx="555" cy="205" r="14"/><circle cx="270" cy="412" r="13"/><circle cx="530" cy="412" r="13"/>
+  </g>
+  <!-- Interlocking hearts -->
+  <path d="M365 268 C365 232 308 228 302 268 C296 310 365 358 365 358 C365 358 434 310 428 268 C422 228 365 232 365 268 Z" fill="#e86a93" opacity="0.88"/>
+  <path d="M435 282 C435 246 378 242 372 282 C366 324 435 372 435 372 C435 372 504 324 498 282 C492 242 435 246 435 282 Z" fill="#c084d4" opacity="0.78"/>
+  <!-- Sparkles -->
+  <g fill="#e6b87d">
+    <path d="M400 140 L405 155 L420 160 L405 165 L400 180 L395 165 L380 160 L395 155 Z"/>
+    <path d="M210 290 L213 299 L222 302 L213 305 L210 314 L207 305 L198 302 L207 299 Z"/>
+    <path d="M590 290 L593 299 L602 302 L593 305 L590 314 L587 305 L578 302 L587 299 Z"/>
+  </g>
+</svg>

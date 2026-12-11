@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="The First Meeting illustration">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a1b3d"/>
+      <stop offset="55%" stop-color="#8b4d7c"/>
+      <stop offset="100%" stop-color="#f7b2c4"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="62%" r="45%">
+      <stop offset="0%" stop-color="#ffe0b5" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffe0b5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky1)"/>
+  <circle cx="400" cy="360" r="240" fill="url(#glow1)"/>
+  <!-- Stars -->
+  <g fill="#fff8f0" opacity="0.85">
+    <circle cx="110" cy="90" r="2"/><circle cx="195" cy="145" r="1.5"/><circle cx="290" cy="70" r="2.2"/>
+    <circle cx="515" cy="85" r="1.8"/><circle cx="630" cy="120" r="2.4"/><circle cx="710" cy="75" r="1.5"/>
+    <circle cx="445" cy="140" r="1.5"/><circle cx="145" cy="210" r="1.4"/><circle cx="665" cy="215" r="1.8"/>
+  </g>
+  <!-- Crescent Moon -->
+  <circle cx="620" cy="120" r="34" fill="#fff3d6" opacity="0.92"/>
+  <circle cx="634" cy="112" r="30" fill="#4f2d56"/>
+  <!-- Soft Hills & Pathway -->
+  <path d="M0 440 Q220 390 420 430 T800 410 L800 600 L0 600 Z" fill="#46254b"/>
+  <path d="M0 490 Q350 450 800 500 L800 600 L0 600 Z" fill="#2d1735"/>
+  <!-- Cherry blossom tree silhouette -->
+  <path d="M90 490 Q110 380 95 270 Q135 230 185 215" stroke="#26122c" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <g fill="#f9bfd3" opacity="0.72">
+    <circle cx="155" cy="220" r="46"/><circle cx="195" cy="240" r="38"/><circle cx="115" cy="240" r="42"/><circle cx="150" cy="185" r="36"/>
+  </g>
+  <!-- Two figures looking toward each other -->
+  <g transform="translate(325,365)">
+    <circle cx="22" cy="20" r="16" fill="#2b1633"/>
+    <path d="M8 40 Q22 36 36 40 L42 108 L4 108 Z" fill="#3b2048"/>
+  </g>
+  <g transform="translate(432,370)">
+    <circle cx="20" cy="20" r="15" fill="#2b1633"/>
+    <path d="M6 40 Q20 36 34 40 L44 104 L-4 104 Z" fill="#d96b94"/>
+  </g>
+  <!-- Floating warm spark between them -->
+  <path d="M400 355 C400 347 390 345 388 352 C386 359 400 368 400 368 C400 368 414 359 412 352 C410 345 400 347 400 355 Z" fill="#ffd1dc"/>
+  <!-- Falling petals -->
+  <g fill="#ffd6e5" opacity="0.8">
+    <ellipse cx="260" cy="260" rx="5" ry="3" transform="rotate(28 260 260)"/>
+    <ellipse cx="360" cy="210" rx="4" ry="2.5" transform="rotate(-18 360 210)"/>
+    <ellipse cx="480" cy="275" rx="5" ry="3" transform="rotate(42 480 275)"/>
+    <ellipse cx="540" cy="340" rx="4" ry="2.5" transform="rotate(-32 540 340)"/>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="The First Date illustration">
+  <defs>
+    <linearGradient id="sunset3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#613a6e"/>
+      <stop offset="45%" stop-color="#db7a96"/>
+      <stop offset="100%" stop-color="#ffd5b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sunset3)"/>
+  <!-- Golden Sun setting -->
+  <circle cx="400" cy="360" r="88" fill="#ffe7b5" opacity="0.88"/>
+  <!-- Shimmering water -->
+  <rect x="0" y="390" width="800" height="210" fill="#5b3464" opacity="0.65"/>
+  <g fill="#ffe9c2" opacity="0.55">
+    <rect x="330" y="410" width="140" height="5" rx="2.5"/>
+    <rect x="355" y="428" width="90" height="4" rx="2"/>
+    <rect x="370" y="445" width="60" height="4" rx="2"/>
+  </g>
+  <!-- String of warm fairy lights -->
+  <path d="M0 110 Q400 185 800 110" fill="none" stroke="#4a284e" stroke-width="3"/>
+  <g fill="#fff1b8">
+    <circle cx="120" cy="132" r="7"/><circle cx="240" cy="148" r="8"/><circle cx="360" cy="158" r="7"/>
+    <circle cx="440" cy="158" r="7"/><circle cx="560" cy="148" r="8"/><circle cx="680" cy="132" r="7"/>
+  </g>
+  <!-- Silhouette walking hand in hand -->
+  <path d="M0 515 Q400 475 800 515 L800 600 L0 600 Z" fill="#2d1735"/>
+  <g transform="translate(345,380)">
+    <circle cx="26" cy="18" r="15" fill="#26122c"/>
+    <path d="M12 36 Q26 32 40 36 L44 108 L8 108 Z" fill="#26122c"/>
+    <circle cx="76" cy="23" r="14" fill="#26122c"/>
+    <path d="M63 40 Q76 36 89 40 L97 108 L55 108 Z" fill="#26122c"/>
+    <!-- Holding hands -->
+    <path d="M38 56 Q52 68 65 58" stroke="#26122c" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Stargazing Night illustration">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#150d26"/>
+      <stop offset="55%" stop-color="#311d4c"/>
+      <stop offset="100%" stop-color="#764377"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg8)"/>
+  <!-- Milky way shimmer -->
+  <path d="M-40 460 Q320 220 840 40" stroke="#e9c8f5" stroke-width="95" opacity="0.11" fill="none"/>
+  <g fill="#fff9ef">
+    <circle cx="95" cy="110" r="2.2"/><circle cx="170" cy="70" r="1.6"/><circle cx="265" cy="150" r="2.5"/>
+    <circle cx="350" cy="95" r="1.8"/><circle cx="450" cy="65" r="2.8"/><circle cx="560" cy="135" r="2"/>
+    <circle cx="670" cy="80" r="2.5"/><circle cx="725" cy="180" r="1.7"/><circle cx="605" cy="225" r="2.2"/>
+  </g>
+  <!-- Shooting star -->
+  <line x1="530" y1="90" x2="415" y2="165" stroke="#ffecc7" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="415" cy="165" r="4" fill="#fff6d6"/>
+  <!-- Hilltop silhouettes -->
+  <path d="M0 440 Q400 370 800 450 L800 600 L0 600 Z" fill="#1b102b"/>
+  <circle cx="385" cy="382" r="14" fill="#12091f"/>
+  <circle cx="420" cy="386" r="13" fill="#12091f"/>
+  <path d="M366 430 L372 396 Q385 392 398 396 L402 430 Z" fill="#12091f"/>
+  <path d="M404 430 L408 399 Q420 395 432 399 L438 430 Z" fill="#12091f"/>
+</svg>

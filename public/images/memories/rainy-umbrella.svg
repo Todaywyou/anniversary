@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Rainy Day Umbrella illustration">
+  <defs>
+    <linearGradient id="bg9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5d537a"/>
+      <stop offset="55%" stop-color="#9e7f9f"/>
+      <stop offset="100%" stop-color="#f3cbd7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg9)"/>
+  <!-- Soft streetlamp glow -->
+  <circle cx="195" cy="230" r="85" fill="#ffe6ba" opacity="0.35"/>
+  <rect x="190" y="230" width="10" height="270" fill="#3a2947"/>
+  <circle cx="195" cy="222" r="16" fill="#fff3cf"/>
+  <!-- Rain streaks -->
+  <g stroke="#ffffff" stroke-width="2" opacity="0.32" stroke-linecap="round">
+    <line x1="120" y1="60" x2="105" y2="105"/><line x1="280" y1="90" x2="265" y2="135"/>
+    <line x1="450" y1="50" x2="435" y2="95"/><line x1="610" y1="110" x2="595" y2="155"/>
+    <line x1="700" y1="70" x2="685" y2="115"/><line x1="350" y1="180" x2="335" y2="225"/>
+  </g>
+  <!-- Cobblestone wet reflection -->
+  <rect x="0" y="485" width="800" height="115" fill="#3b2949"/>
+  <!-- Shared Rose-Pink Umbrella -->
+  <path d="M295 295 A115 95 0 0 1 525 295 Q485 280 450 295 Q410 280 370 295 Q335 280 295 295 Z" fill="#e5638d"/>
+  <line x1="410" y1="200" x2="410" y2="395" stroke="#2f1c3c" stroke-width="5"/>
+  <!-- Two figures sheltered closely -->
+  <circle cx="385" cy="342" r="15" fill="#2c1939"/>
+  <circle cx="430" cy="346" r="14" fill="#2c1939"/>
+  <path d="M368 362 Q385 358 402 362 L404 488 L364 488 Z" fill="#2c1939"/>
+  <path d="M412 364 Q430 360 446 364 L452 488 L408 488 Z" fill="#2c1939"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="The First Conversation illustration">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde8ef"/>
+      <stop offset="50%" stop-color="#f3e5f5"/>
+      <stop offset="100%" stop-color="#fff4e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg2)"/>
+  <!-- Cozy window arch -->
+  <path d="M160 470 L160 210 A240 190 0 0 1 640 210 L640 470 Z" fill="#ffe6f0" stroke="#e2b4c8" stroke-width="6"/>
+  <path d="M180 460 L180 218 A220 175 0 0 1 620 218 L620 460 Z" fill="#462b57"/>
+  <!-- Night twilight stars outside window -->
+  <g fill="#fff2d8" opacity="0.9">
+    <circle cx="270" cy="175" r="2.2"/><circle cx="340" cy="120" r="1.8"/><circle cx="465" cy="145" r="2.5"/><circle cx="530" cy="200" r="2"/>
+  </g>
+  <circle cx="490" cy="170" r="24" fill="#ffe9bd" opacity="0.9"/>
+  <!-- Window panes -->
+  <line x1="400" y1="45" x2="400" y2="465" stroke="#e2b4c8" stroke-width="5"/>
+  <line x1="170" y1="275" x2="630" y2="275" stroke="#e2b4c8" stroke-width="5"/>
+  <!-- Cafe table & warm cups -->
+  <ellipse cx="400" cy="495" rx="230" ry="38" fill="#d9a5b3"/>
+  <rect x="385" y="495" width="30" height="105" fill="#c18597"/>
+  <!-- Two coffee cups with rising steam hearts -->
+  <rect x="295" y="438" width="46" height="44" rx="8" fill="#fff"/>
+  <path d="M341 448 C355 448 355 470 341 470" fill="none" stroke="#fff" stroke-width="5"/>
+  <rect x="458" y="438" width="46" height="44" rx="8" fill="#ffe0ea"/>
+  <path d="M504 448 C518 448 518 470 504 470" fill="none" stroke="#ffe0ea" stroke-width="5"/>
+  <!-- Steam & speech bubbles -->
+  <path d="M318 424 Q308 402 322 385" fill="none" stroke="#f7b2c4" stroke-width="3" stroke-linecap="round"/>
+  <path d="M480 424 Q492 402 476 385" fill="none" stroke="#f7b2c4" stroke-width="3" stroke-linecap="round"/>
+  <rect x="255" y="295" width="125" height="58" rx="24" fill="#fff9fb" opacity="0.95"/>
+  <rect x="420" y="315" width="125" height="58" rx="24" fill="#ffd9e6" opacity="0.95"/>
+  <path d="M317 316 C317 310 309 308 307 314 C305 320 317 328 317 328 C317 328 329 320 327 314 C325 308 317 310 317 316 Z" fill="#e5638d"/>
+  <path d="M482 336 C482 330 474 328 472 334 C470 340 482 348 482 348 C482 348 494 340 492 334 C490 328 482 330 482 336 Z" fill="#c94b76"/>
+</svg>
